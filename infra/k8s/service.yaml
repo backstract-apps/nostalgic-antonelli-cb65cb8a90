@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nostalgic-antonelli-cb65cb8a90-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: nostalgic-antonelli-cb65cb8a90
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
